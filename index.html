@@ -85,4 +85,447 @@ nav .container{display:flex;justify-content:space-between;align-items:center;hei
 .cases .sec-num{color:#4ADE9B}
 .case{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;padding:56px 0;border-top:1px solid rgba(241,243,236,.18)}
 .case:first-of-type{border-top:none;padding-top:0}
-.case-tag{font-family:var(--
+.case-tag{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#4ADE9B;display:block;margin-bottom:14px}
+.case h3{font-family:var(--display);font-weight:900;font-size:2.2rem;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:14px}
+.case .desc{color:rgba(241,243,236,.75);font-size:1rem;margin-bottom:22px;max-width:520px}
+.case .did{font-size:.9rem;color:rgba(241,243,236,.6);margin-bottom:20px}
+.case .did b{color:var(--paper)}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.tools span{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;border:1px solid rgba(241,243,236,.3);padding:5px 12px;text-transform:uppercase}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.metric{border:1px solid rgba(241,243,236,.25);padding:22px;transition:all .25s;background:rgba(241,243,236,.03)}
+.metric:hover{border-color:var(--orange);transform:translateY(-4px)}
+.metric .val{font-family:var(--display);font-weight:900;font-size:2.4rem;line-height:1;color:var(--orange)}
+.metric .val.g{color:#4ADE9B}
+.metric .lab{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(241,243,236,.55);margin-top:8px}
+.stack{padding:90px 0}
+.stack-row{display:flex;gap:20px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.stack-cat{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);font-weight:600;min-width:170px}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{font-family:var(--mono);font-size:.8rem;border:1.5px solid var(--ink);padding:7px 16px;background:#fff;transition:all .2s;cursor:default}
+.chip:hover{background:var(--green);color:#fff;transform:translateY(-3px);box-shadow:3px 3px 0 var(--ink)}
+.journey{padding:90px 0;background:rgba(255,255,255,.5)}
+.timeline{border-left:2px solid var(--ink);padding-left:40px;margin-left:8px}
+.t-item{position:relative;padding-bottom:44px}
+.t-item:last-child{padding-bottom:0}
+.t-item::before{content:'';position:absolute;left:-48px;top:6px;width:14px;height:14px;background:var(--orange);border:2px solid var(--ink)}
+.t-item:hover::before{background:var(--green)}
+.t-date{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--green);font-weight:600}
+.t-item h3{font-family:var(--display);font-weight:800;font-size:1.3rem;text-transform:uppercase;margin:6px 0 2px}
+.t-company{font-weight:600;font-size:.92rem;color:var(--orange);margin-bottom:8px}
+.t-item p{font-size:.92rem;color:rgba(15,22,19,.68);max-width:640px}
+.edu{padding:90px 0}
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:32px}
+.edu-card{border:2px solid var(--ink);background:#fff;padding:28px;box-shadow:6px 6px 0 var(--ink);transition:all .2s}
+.edu-card:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 var(--green)}
+.edu-card h3{font-family:var(--display);font-weight:800;font-size:1.1rem;text-transform:uppercase;margin-bottom:6px}
+.edu-card .school{color:var(--green);font-weight:600;font-size:.92rem}
+.edu-card .year{font-family:var(--mono);font-size:.75rem;color:rgba(15,22,19,.55);margin-top:6px}
+.certs{display:flex;gap:14px;flex-wrap:wrap}
+.cert{font-family:var(--mono);font-size:.8rem;font-weight:600;letter-spacing:.06em;border:2px solid var(--green);color:var(--green);padding:9px 20px;background:rgba(11,138,75,.06)}
+.cta{background:var(--orange);border-top:2px solid var(--ink);padding:100px 0}
+.cta .small{font-family:var(--mono);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;display:block}
+.cta h2{font-family:var(--display);font-weight:900;font-size:clamp(3rem,9vw,6.5rem);text-transform:uppercase;letter-spacing:-.03em;line-height:.95;color:var(--ink);margin-bottom:20px}
+.cta p{font-size:1.1rem;color:rgba(15,22,19,.8);max-width:520px;margin-bottom:36px}
+.cta .btn-solid{box-shadow:5px 5px 0 var(--paper)}
+.cta .btn-solid:hover{box-shadow:8px 8px 0 var(--paper)}
+.cta .btn-ghost{border-color:var(--ink);color:var(--ink)}
+.cta .btn-ghost:hover{background:var(--ink);color:var(--orange)}
+footer{background:var(--ink);color:var(--paper);padding:44px 0}
+footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-family:var(--mono);font-size:.75rem;letter-spacing:.08em}
+footer a{color:#4ADE9B;text-decoration:none}
+footer a:hover{color:var(--orange)}
+.reveal{transition:opacity .7s ease,transform .7s ease}
+@media(max-width:960px){.hero{grid-template-columns:1fr;padding:60px 0}.dash{transform:none;max-width:480px}.case{grid-template-columns:1fr;gap:32px}.service{grid-template-columns:50px 1fr;gap:16px}.service .price{grid-column:2}.service .arrow{display:none}.nav-links a{display:none}.edu-grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<div class="ticker">
+  <div class="ticker-track">
+    <span>PLANTBIT — 140 LEAD A €2,17 <b>✦</b> SCUTER — 160 ACQUISIZIONI/SETTIMANA <b>✦</b> LAVANDA NATURALE — 0→1 IN 7 GIORNI <b>✦</b> UNGUESS — 3 PRODOTTI PLG <b>✦</b> ~20 CLIENTI GESTITI <b>✦</b> META ADS · GOOGLE ADS · TIKTOK ADS <b>✦</b>&nbsp;</span>
+    <span>PLANTBIT — 140 LEAD A €2,17 <b>✦</b> SCUTER — 160 ACQUISIZIONI/SETTIMANA <b>✦</b> LAVANDA NATURALE — 0→1 IN 7 GIORNI <b>✦</b> UNGUESS — 3 PRODOTTI PLG <b>✦</b> ~20 CLIENTI GESTITI <b>✦</b> META ADS · GOOGLE ADS · TIKTOK ADS <b>✦</b>&nbsp;</span>
+  </div>
+</div>
+
+<nav>
+  <div class="container">
+    <a class="logo" href="#">FC<em>//</em>GROWTH</a>
+    <div class="nav-links">
+      <a href="#servizi" data-i18n="nav1">Servizi</a>
+      <a href="#risultati" data-i18n="nav2">Risultati</a>
+      <a href="#stack">Stack</a>
+      <a href="#percorso" data-i18n="nav3">Percorso</a>
+      <a href="https://calendly.com/f-ciaccio8/30min" target="_blank" data-i18n="nav4">Prenota Call</a>
+      <button class="lang" id="langBtn">EN</button>
+      <span class="badge"><span class="dot"></span><span data-i18n="badge">Disponibile</span></span>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="hero">
+    <div>
+      <span class="kicker" data-i18n="kicker">// Growth Marketing Consultant — Roma</span>
+      <h1>Fernando<br><span class="outline">Ciaccio</span><span class="accent">.</span></h1>
+      <p class="sub" data-i18n="sub">Performance marketing, product analytics e marketing automation per startup e PMI. Analizzo i dati, identifico le inefficienze e costruisco sistemi di acquisizione e retention che generano risultati misurabili. ~20 clienti gestiti, dal B2B SaaS all'e-commerce.</p>
+      <div class="hero-buttons">
+        <a href="https://calendly.com/f-ciaccio8/30min" target="_blank" class="btn btn-solid" data-i18n="btn1">Prenota una call →</a>
+        <a href="#risultati" class="btn btn-ghost" data-i18n="btn2">Esplora i case study</a>
+      </div>
+      <div class="sector-tags">
+        <span>B2B SAAS</span><span>E-COMMERCE</span><span>MARKETPLACE</span><span>AGRITECH</span><span>MOBILITY</span><span>LOGISTICA</span>
+      </div>
+    </div>
+    <div class="dash">
+      <div class="dash-head"><span class="live">● LIVE — GROWTH DASHBOARD</span><span>Q3 2026</span></div>
+      <div class="chart">
+        <div class="bar" style="height:34%;animation-delay:.1s"></div>
+        <div class="bar" style="height:48%;animation-delay:.2s"></div>
+        <div class="bar" style="height:41%;animation-delay:.3s"></div>
+        <div class="bar" style="height:62%;animation-delay:.4s"></div>
+        <div class="bar" style="height:58%;animation-delay:.5s"></div>
+        <div class="bar hot" style="height:82%;animation-delay:.6s"></div>
+        <div class="bar hot" style="height:100%;animation-delay:.7s"></div>
+      </div>
+      <div class="chart-label" data-i18n="chart">Andamento performance — ultime 7 settimane</div>
+      <div class="dash-grid">
+        <div class="dash-stat"><div class="num" data-count="2.17" data-decimals="2" data-prefix="€">€2,17</div><div class="lbl" data-i18n="d1">CPL medio — Plantbit</div></div>
+        <div class="dash-stat"><div class="num o" data-count="160">160</div><div class="lbl" data-i18n="d2">Acquisizioni/sett. — Scuter</div></div>
+        <div class="dash-stat"><div class="num" data-count="20" data-prefix="~">~20</div><div class="lbl" data-i18n="d3">Clienti gestiti</div></div>
+        <div class="dash-stat"><div class="num o" data-count="3" data-suffix="+">3+</div><div class="lbl" data-i18n="d4">Anni di esperienza</div></div>
+      </div>
+      <div class="dash-foot">Meta Ads · GA4 · Mixpanel · Klaviyo · AI</div>
+    </div>
+  </div>
+</div>
+
+<section class="services" id="servizi">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num" data-i18n="snum">( 01 — SERVIZI )</span>
+      <h2 class="sec-title" data-i18n="stitle">Come posso<br>aiutarti</h2>
+    </div>
+    <a class="service reveal" href="https://calendly.com/f-ciaccio8/30min" target="_blank">
+      <span class="idx">01</span>
+      <div><h3>Meta Ads Management</h3><p data-i18n="s1">Gestione strategica delle campagne Meta: pianificazione full-funnel, allocazione del budget, creative testing e ottimizzazione continua. Reporting trasparente e orientato ai KPI. Per e-commerce, SaaS e attività locali.</p></div>
+      <span class="price">da €500/mese</span><span class="arrow">→</span>
+    </a>
+    <a class="service reveal" href="https://calendly.com/f-ciaccio8/30min" target="_blank">
+      <span class="idx">02</span>
+      <div><h3>Marketing Audit</h3><p data-i18n="s2">Analisi approfondita di account ads, infrastruttura di tracking e funnel di conversione. Report operativo di 10+ pagine con raccomandazioni priorizzate per impatto, più una call di 30 minuti per discuterle insieme.</p></div>
+      <span class="price">da €300</span><span class="arrow">→</span>
+    </a>
+    <a class="service reveal" href="https://calendly.com/f-ciaccio8/30min" target="_blank">
+      <span class="idx">03</span>
+      <div><h3>Automation + AI</h3><p data-i18n="s3">Implementazione di CRM e flussi di marketing automation: welcome series, recupero carrello, win-back. Copywriting assistito da AI e revisionato manualmente. L'obiettivo: massimizzare il valore di ogni cliente senza incrementare la spesa in acquisizione.</p></div>
+      <span class="price">da €600</span><span class="arrow">→</span>
+    </a>
+    <a class="service reveal" href="https://calendly.com/f-ciaccio8/30min" target="_blank">
+      <span class="idx">04</span>
+      <div><h3>Growth Retainer</h3><p data-i18n="s4">Un reparto marketing esterno a tutti gli effetti: gestione multi-canale, analytics, automation, reporting mensile e consulenza strategica continuativa. Un unico interlocutore al posto di più figure scollegate.</p></div>
+      <span class="price">da €1.000/mese</span><span class="arrow">→</span>
+    </a>
+    <div class="extras reveal">
+      <span class="extras-label" data-i18n="exlabel">Servizi complementari:</span>
+      <span class="extras-item" data-i18n="ex1">Setup infrastrutturale (BM, Pixel, CAPI, tracking) — <b>€150</b></span>
+      <span class="extras-item" data-i18n="ex2">Creative statiche — <b>da €50/cad</b></span>
+      <span class="extras-item" data-i18n="ex3">Video ads — <b>da €80/cad</b></span>
+      <span class="extras-item" data-i18n="ex4">Pacchetto creativo completo (4-6 asset) — <b>da €250</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="cases" id="risultati">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num" data-i18n="cnum">( 02 — RISULTATI )</span>
+      <h2 class="sec-title" style="color:var(--paper)" data-i18n="ctitle">Risultati misurabili,<br>progetti reali</h2>
+    </div>
+    <div class="case reveal">
+      <div>
+        <span class="case-tag">Case 01 — AgriTech · B2B</span>
+        <h3>Plantbit</h3>
+        <p class="desc" data-i18n="p1">Plantbit si rivolge ad agricoltori e agronomi — un segmento che su Meta richiede un approccio altamente specializzato. In un settore dove il CPL medio B2B oscilla tra €10 e €15, abbiamo raggiunto €2,17. La leva: creative costruite sul linguaggio e sulle esigenze reali del target.</p>
+        <p class="did" data-i18n="p1d"><b>Approccio:</b> creative sviluppate con un registro verticale sul settore agricolo, campagne Lead Ads con targeting di nicchia e ottimizzazione iterativa su CPL e qualità del lead. Risultato: 140 lead generati, con un tasso di conversione lead→SQL superiore al 20%.</p>
+        <div class="tools"><span>Meta Ads</span><span>Lead Ads</span><span>Creative Testing</span><span>Funnel B2B</span></div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="val" data-count="2.17" data-decimals="2" data-prefix="€">€2,17</div><div class="lab" data-i18n="p1m">CPL medio (vs €10-15 settore)</div></div>
+        <div class="metric"><div class="val g" data-count="140">140</div><div class="lab" data-i18n="p1m2">Lead generati</div></div>
+        <div class="metric"><div class="val" data-count="20" data-suffix="%+">20%+</div><div class="lab" data-i18n="p1m3">Conversione lead→SQL</div></div>
+      </div>
+    </div>
+    <div class="case reveal">
+      <div>
+        <span class="case-tag">Case 02 — Mobility · Sharing Economy</span>
+        <h3>Scuter</h3>
+        <p class="desc" data-i18n="p2">Servizio di scooter sharing attivo a Milano, in un mercato con 4+ competitor consolidati e budget significativamente superiori. Il cliente (gestito tramite LTV) aveva un obiettivo preciso: costo per install sotto €2.</p>
+        <p class="did" data-i18n="p2d"><b>Approccio:</b> gestione di un budget mensile di €1.8K allocato tra campagne di install e acquisizione. Testing sistematico delle creative con eliminazione progressiva degli asset meno performanti. Reporting settimanale al team. Risultato: CPI a €2 (target raggiunto) e 160 nuove acquisizioni settimanali a un costo medio di €3,20.</p>
+        <div class="tools"><span>Meta Ads</span><span>Google Ads</span><span>App Install</span><span>Budget Allocation</span></div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="val" data-count="2" data-prefix="€">€2</div><div class="lab" data-i18n="p2m">Cost Per Install (target ✓)</div></div>
+        <div class="metric"><div class="val g" data-count="160">160</div><div class="lab" data-i18n="p2m2">Acquisizioni / settimana</div></div>
+        <div class="metric"><div class="val" data-count="3.20" data-decimals="2" data-prefix="€">€3,20</div><div class="lab" data-i18n="p2m3">Costo medio acquisizione</div></div>
+      </div>
+    </div>
+    <div class="case reveal">
+      <div>
+        <span class="case-tag">Case 03 — E-commerce · B2C</span>
+        <h3>Lavanda Naturale</h3>
+        <p class="desc" data-i18n="p3">E-commerce B2C di prodotti alla lavanda, avviato da zero: nessun pixel installato, nessuno storico, nessun dato pregresso. Budget iniziale: €10 al giorno. L'obiettivo: validare la domanda nel minor tempo possibile.</p>
+        <p class="did" data-i18n="p3d"><b>Approccio:</b> implementazione completa dell'infrastruttura — Business Manager, Pixel, Conversions API, catalogo prodotti. Creative essenziali ma curate, campagne geolocalizzate per massimizzare la rilevanza con un budget contenuto. Risultato: 3 vendite nei primi 7 giorni, sufficienti a validare il prodotto. Il cliente ha successivamente scalato a livello nazionale.</p>
+        <div class="tools"><span>Meta Ads</span><span>Business Manager</span><span>Pixel + CAPI</span><span>Geotargeting</span></div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="val">0→1</div><div class="lab" data-i18n="p3m">BM implementato da zero</div></div>
+        <div class="metric"><div class="val g" data-count="7">7</div><div class="lab" data-i18n="p3m2">Giorni alle prime vendite</div></div>
+        <div class="metric"><div class="val" data-count="10" data-prefix="€" data-suffix="/gg">€10/gg</div><div class="lab" data-i18n="p3m3">Budget iniziale</div></div>
+      </div>
+    </div>
+    <div class="case reveal">
+      <div>
+        <span class="case-tag">Case 04 — B2B SaaS · PLG</span>
+        <h3>Unguess</h3>
+        <p class="desc" data-i18n="p4">Lancio di 3 nuovi prodotti in modalità Product-Led Growth: un modello in cui il prodotto è il principale motore di acquisizione e retention, senza un team sales dedicato. Fase early-stage, con una base dati ancora in costruzione.</p>
+        <p class="did" data-i18n="p4d"><b>Approccio:</b> definizione della strategia di go-to-market per i 3 prodotti, implementazione delle campagne performance e configurazione del product analytics per monitorare attivazione e conversione. In fase early-stage, il focus è stato sulla costruzione delle fondamenta: tracking, ipotesi e prime ottimizzazioni.</p>
+        <div class="tools"><span>Meta Ads</span><span>Product Analytics</span><span>PLG Strategy</span><span>Funnel Analysis</span></div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="val" data-count="3">3</div><div class="lab" data-i18n="p4m">Prodotti lanciati</div></div>
+        <div class="metric"><div class="val g">PLG</div><div class="lab" data-i18n="p4m2">Modello di crescita</div></div>
+        <div class="metric"><div class="val">B2B</div><div class="lab" data-i18n="p4m3">SaaS · Early-stage</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stack" id="stack">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num" data-i18n="knum">( 03 — STACK )</span>
+      <h2 class="sec-title" data-i18n="ktitle">Strumenti &<br>tecnologie</h2>
+    </div>
+    <div class="stack-row reveal"><span class="stack-cat">Performance</span><div class="chips"><span class="chip">Meta Ads</span><span class="chip">Google Ads</span><span class="chip">TikTok Ads</span></div></div>
+    <div class="stack-row reveal"><span class="stack-cat">Analytics & Data</span><div class="chips"><span class="chip">Mixpanel</span><span class="chip">Amplitude</span><span class="chip">PostHog</span><span class="chip">GA4</span><span class="chip">Excel</span></div></div>
+    <div class="stack-row reveal"><span class="stack-cat">Automation & CRM</span><div class="chips"><span class="chip">HubSpot</span><span class="chip">Klaviyo</span><span class="chip">Customer.io</span><span class="chip">Zapier</span><span class="chip">Make</span></div></div>
+    <div class="stack-row reveal"><span class="stack-cat">AI & Build</span><div class="chips"><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">Perplexity</span><span class="chip">Lovable</span><span class="chip">Manus</span><span class="chip">Gamma</span></div></div>
+    <div class="stack-row reveal"><span class="stack-cat">Design & Content</span><div class="chips"><span class="chip">Figma</span><span class="chip">Canva</span><span class="chip">Adobe Suite</span><span class="chip">WordPress</span><span class="chip">Miro</span></div></div>
+  </div>
+</section>
+
+<section class="journey" id="percorso">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num" data-i18n="jnum">( 04 — PERCORSO )</span>
+      <h2 class="sec-title" data-i18n="jtitle">Percorso<br>professionale</h2>
+    </div>
+    <div class="timeline">
+      <div class="t-item reveal">
+        <span class="t-date">Apr 2024 — Oggi</span>
+        <h3>Growth Marketing Consultant</h3>
+        <div class="t-company">LTV — Strategic Consulting Firm · Roma</div>
+        <p data-i18n="j1">Gestione di un portafoglio di circa 20 clienti tra SaaS, marketplace, e-commerce, AgriTech e logistica. Supporto a founder e team executive nelle decisioni di acquisizione e retention: dalla pianificazione delle campagne performance all'analisi del comportamento utente, dalla configurazione delle automation CRM alla produzione di materiali strategici.</p>
+      </div>
+      <div class="t-item reveal">
+        <span class="t-date">Giu — Ago 2025</span>
+        <h3>External Consultant — Boston Startup Ecosystem</h3>
+        <div class="t-company">Venture Café Cambridge · Harvard Innovation Labs · USA</div>
+        <p data-i18n="j2">Tre mesi all'interno dell'ecosistema startup di Boston/Cambridge, tra Venture Café e Harvard Innovation Labs. Confronto diretto con founder, investitori e operatori del mercato USA su metodologie di crescita, product strategy e cultura imprenditoriale.</p>
+      </div>
+      <div class="t-item reveal">
+        <span class="t-date">Gen — Mar 2024</span>
+        <h3>Junior Analyst</h3>
+        <div class="t-company">LVenture Group — VC Fund · Roma</div>
+        <p data-i18n="j3">In un fondo VC early-stage: analisi competitiva, validazione di mercato attraverso customer development e definizione della content strategy per le startup in portafoglio.</p>
+      </div>
+      <div class="t-item reveal">
+        <span class="t-date">Ott 2021 — Feb 2022</span>
+        <h3>Innovation Team Intern</h3>
+        <div class="t-company">Wish Innovation S.r.l. · Rende (CS)</div>
+        <p data-i18n="j4">Prima esperienza in consulenza strategica: mappatura dei trend R&D e identificazione di tecnologie emergenti, tradotte in opportunità e approcci strategici per l'azienda.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="edu">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num" data-i18n="enum">( 05 — FORMAZIONE )</span>
+      <h2 class="sec-title" data-i18n="etitle">Formazione &<br>certificazioni</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <h3 data-i18n="e1h">Master in Marketing Management</h3>
+        <div class="school">LUISS Business School — Roma</div>
+        <div class="year" data-i18n="e1y">2022 – 2023 · Major in Digital Marketing</div>
+      </div>
+      <div class="edu-card reveal">
+        <h3 data-i18n="e2h">Laurea in Economia — Management & Finance</h3>
+        <div class="school" data-i18n="e2s">Università della Calabria</div>
+        <div class="year" data-i18n="e2y">2018 – 2022 · Tesi: "Equity Crowdfunding, la nuova regolamentazione UE"</div>
+      </div>
+    </div>
+    <div class="certs reveal">
+      <span class="cert">✓ META ADS</span>
+      <span class="cert">✓ GOOGLE ADS</span>
+      <span class="cert">✓ IELTS — ENGLISH FLUENT</span>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contatti">
+  <div class="container">
+    <span class="small reveal" data-i18n="ctasmall">// Il tuo prodotto merita numeri migliori?</span>
+    <h2 class="reveal" data-i18n="ctah2">Parliamone.</h2>
+    <p class="reveal" data-i18n="ctap">30 minuti, senza impegno. Analizziamo insieme i tuoi numeri e ti dico con trasparenza se e come posso aiutarti.</p>
+    <div class="hero-buttons reveal">
+      <a href="https://calendly.com/f-ciaccio8/30min" target="_blank" class="btn btn-solid" data-i18n="ctabtn">📅 Prenota una call</a>
+      <a href="mailto:f.ciaccio8@gmail.com" class="btn btn-ghost">📩 f.ciaccio8@gmail.com</a>
+      <a href="https://www.linkedin.com/in/fernando-ciaccio-b78799261/" target="_blank" class="btn btn-ghost">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <span>© 2026 FERNANDO CIACCIO — GROWTH MARKETING CONSULTANT · ROMA</span>
+    <span><a href="mailto:f.ciaccio8@gmail.com">f.ciaccio8@gmail.com</a> · <a href="tel:+393459090421">+39 345 9090421</a> · <span data-i18n="foot">DATI · STRATEGIA · ESECUZIONE</span></span>
+  </div>
+</footer>
+
+<!-- BLOCCO 1: animazioni (se questo gira, il sito è vivo anche senza il blocco 2) -->
+<script>
+(function () {
+  var reveals = document.querySelectorAll('.reveal');
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'none';
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(function (el) {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(28px)';
+    io.observe(el);
+  });
+
+  function animateCount(el) {
+    var t = parseFloat(el.dataset.count);
+    var d = parseInt(el.dataset.decimals || 0, 10);
+    var p = el.dataset.prefix || '';
+    var s = el.dataset.suffix || '';
+    var dur = 1400, st = performance.now();
+    function tick(now) {
+      var pr = Math.min((now - st) / dur, 1);
+      var e = 1 - Math.pow(1 - pr, 3);
+      var v = (t * e).toFixed(d).replace('.', ',');
+      el.textContent = p + v + s;
+      if (pr < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  var ioN = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { animateCount(e.target); ioN.unobserve(e.target); }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('[data-count]').forEach(function (el) { ioN.observe(el); });
+})();
+</script>
+
+<!-- BLOCCO 2: traduzioni EN/IT (isolato: se si rompe, il resto del sito resta intatto) -->
+<script>
+(function () {
+  var EN = {
+    nav1: "Services",
+    nav2: "Results",
+    nav3: "Background",
+    nav4: "Book a Call",
+    badge: "Available",
+    kicker: "// Growth Marketing Consultant — Rome, Italy",
+    sub: "Performance marketing, product analytics and marketing automation for startups and SMEs. I analyse the data, identify inefficiencies and build acquisition and retention systems that deliver measurable results. ~20 clients managed, from B2B SaaS to e-commerce.",
+    btn1: "Book a call →",
+    btn2: "Explore case studies",
+    chart: "Performance trend — last 7 weeks",
+    d1: "Avg CPL — Plantbit",
+    d2: "Acquisitions/wk — Scuter",
+    d3: "Clients managed",
+    d4: "Years of experience",
+    snum: "( 01 — SERVICES )",
+    stitle: "How I can<br>help you",
+    s1: "Strategic management of Meta campaigns: full-funnel planning, budget allocation, creative testing and continuous optimization. Transparent, KPI-driven reporting. For e-commerce, SaaS and local businesses.",
+    s2: "In-depth analysis of your ads account, tracking infrastructure and conversion funnel. A 10+ page operational report with impact-prioritized recommendations, plus a 30-minute call to walk through them together.",
+    s3: "CRM implementation and marketing automation workflows: welcome series, cart recovery, win-back. AI-assisted copywriting, manually reviewed. The goal: maximize customer lifetime value without increasing acquisition spend.",
+    s4: "A fully outsourced marketing department: multi-channel management, analytics, automation, monthly reporting and ongoing strategic consulting. One point of contact instead of disconnected freelancers.",
+    exlabel: "Complementary services:",
+    ex1: "Infrastructure setup (BM, Pixel, CAPI, tracking) — <b>€150</b>",
+    ex2: "Static creatives — <b>from €50/each</b>",
+    ex3: "Video ads — <b>from €80/each</b>",
+    ex4: "Full creative package (4-6 assets) — <b>from €250</b>",
+    cnum: "( 02 — RESULTS )",
+    ctitle: "Measurable results,<br>real projects",
+    p1: "Plantbit targets farmers and agronomists — a segment that demands a highly specialized approach on Meta. In a sector where average B2B CPL ranges between €10 and €15, we achieved €2.17. The lever: creatives built around the target's actual language and needs.",
+    p1d: "<b>Approach:</b> creatives developed with a sector-specific register, Lead Ads campaigns with niche targeting and iterative optimization on CPL and lead quality. Result: 140 leads generated, with a lead-to-SQL conversion rate above 20%.",
+    p1m: "Avg CPL (vs €10-15 industry)",
+    p1m2: "Leads generated",
+    p1m3: "Lead→SQL conversion",
+    p2: "A scooter sharing service operating in Milan, in a market with 4+ established competitors and significantly larger budgets. The client (managed through LTV) had a precise target: cost per install under €2.",
+    p2d: "<b>Approach:</b> management of a €1.8K monthly budget allocated between install and acquisition campaigns. Systematic creative testing with progressive elimination of underperforming assets. Weekly reporting to the team. Result: CPI at €2 (target achieved) and 160 new weekly acquisitions at an average cost of €3.20.",
+    p2m: "Cost Per Install (target ✓)",
+    p2m2: "Acquisitions / week",
+    p2m3: "Avg acquisition cost",
+    p3: "A B2C e-commerce for lavender products, launched from scratch: no pixel installed, no historical data, no prior performance. Initial budget: €10 per day. The objective: validate demand in the shortest possible time.",
+    p3d: "<b>Approach:</b> full infrastructure implementation — Business Manager, Pixel, Conversions API, product catalog. Clean, well-crafted creatives with geo-targeted campaigns to maximize relevance on a limited budget. Result: 3 sales within the first 7 days, enough to validate the product. The client subsequently scaled nationally.",
+    p3m: "BM built from scratch",
+    p3m2: "Days to first sales",
+    p3m3: "Initial budget",
+    p4: "Launch of 3 new products in Product-Led Growth mode: a model where the product itself drives acquisition and retention, without a dedicated sales team. Early-stage phase, with a data foundation still being built.",
+    p4d: "<b>Approach:</b> go-to-market strategy definition for all 3 products, performance campaign implementation and product analytics configuration to track activation and conversion. In an early-stage context, the focus was on building the foundations: tracking, hypotheses and initial optimizations.",
+    p4m: "Products launched",
+    p4m2: "Growth model",
+    p4m3: "SaaS · Early-stage",
+    knum: "( 03 — STACK )",
+    ktitle: "Tools &<br>technologies",
+    jnum: "( 04 — BACKGROUND )",
+    jtitle: "Professional<br>background",
+    j1: "Management of a portfolio of approximately 20 clients across SaaS, marketplaces, e-commerce, AgriTech and logistics. Supporting founders and executive teams in acquisition and retention decisions: from performance campaign planning to user behavior analysis, from CRM automation configuration to strategic materials production.",
+    j2: "Three months within the Boston/Cambridge startup ecosystem, between Venture Café and Harvard Innovation Labs. Direct engagement with founders, investors and operators from the US market on growth methodologies, product strategy and entrepreneurial culture.",
+    j3: "At an early-stage VC fund: competitive analysis, market validation through customer development and content strategy definition for portfolio startups.",
+    j4: "First experience in strategic consulting: R&D trend mapping and identification of emerging technologies, translated into strategic opportunities and approaches for the company.",
+    enum: "( 05 — EDUCATION )",
+    etitle: "Education &<br>certifications",
+    e1h: "Master's in Marketing Management",
+    e1y: "2022 – 2023 · Major in Digital Marketing",
+    e2h: "Bachelor's in Economics — Management & Finance",
+    e2s: "University of Calabria",
+    e2y: "2018 – 2022 · Thesis: 'Equity Crowdfunding, the new EU regulation'",
+    ctasmall: "// Your product deserves better numbers?",
+    ctah2: "Let's talk.",
+    ctap: "30 minutes, no commitment. We analyze your numbers together and I tell you transparently whether and how I can help.",
+    ctabtn: "📅 Book a call",
+    foot: "DATA · STRATEGY · EXECUTION"
+  };
+
+  var cur = 'it';
+  var langBtn = document.getElementById('langBtn');
+  if (!langBtn) return;
+  langBtn.addEventListener('click', function () {
+    cur = (cur === 'it') ? 'en' : 'it';
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      if (!el.dataset.it) el.dataset.it = el.innerHTML;
+      el.innerHTML = (cur === 'en') ? (EN[el.dataset.i18n] || el.dataset.it) : el.dataset.it;
+    });
+    langBtn.textContent = (cur === 'it') ? 'EN' : 'IT';
+    document.documentElement.lang = cur;
+  });
+})();
+</script>
+
+</body>
+</html>
