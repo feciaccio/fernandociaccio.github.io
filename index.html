@@ -36,14 +36,14 @@ body{
 .container{max-width:1140px;margin:0 auto;padding:0 24px}
 section{scroll-margin-top:90px}
 
-/* ---------- TICKER ---------- */
+/* TICKER */
 .ticker{background:var(--green-dark);color:var(--paper);overflow:hidden;border-bottom:2px solid var(--ink)}
 .ticker-track{display:flex;width:max-content;animation:scroll 30s linear infinite}
 .ticker span{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;padding:10px 0;white-space:nowrap}
 .ticker b{color:var(--orange);padding:0 18px;font-weight:600}
 @keyframes scroll{to{transform:translateX(-50%)}}
 
-/* ---------- NAV ---------- */
+/* NAV */
 nav{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:2px solid var(--ink)}
 nav .container{display:flex;justify-content:space-between;align-items:center;height:62px}
 .logo{font-family:var(--display);font-weight:900;font-size:1.05rem;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
@@ -56,7 +56,7 @@ nav .container{display:flex;justify-content:space-between;align-items:center;hei
 .dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(11,138,75,.5)}70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
 
-/* ---------- HERO ---------- */
+/* HERO */
 .hero{padding:80px 0 90px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
 .kicker{font-family:var(--mono);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin-bottom:20px;display:block}
 .hero h1{font-family:var(--display);font-weight:900;font-size:clamp(3rem,7vw,5.4rem);line-height:.95;letter-spacing:-.03em;text-transform:uppercase}
@@ -72,7 +72,7 @@ nav .container{display:flex;justify-content:space-between;align-items:center;hei
 .sector-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:36px}
 .sector-tags span{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;border:1px solid var(--line);padding:5px 12px;background:rgba(255,255,255,.6)}
 
-/* dashboard card */
+/* DASHBOARD */
 .dash{background:var(--green-dark);color:var(--paper);border:2px solid var(--ink);box-shadow:9px 9px 0 var(--orange);padding:26px;transform:rotate(1.2deg);transition:transform .3s}
 .dash:hover{transform:rotate(0deg)}
 .dash-head{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid rgba(241,243,236,.2);padding-bottom:14px;margin-bottom:20px}
@@ -89,12 +89,12 @@ nav .container{display:flex;justify-content:space-between;align-items:center;hei
 .dash-stat .lbl{font-family:var(--mono);font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(241,243,236,.6);margin-top:6px}
 .dash-foot{font-family:var(--mono);font-size:.65rem;letter-spacing:.12em;color:rgba(241,243,236,.45);margin-top:18px;text-transform:uppercase}
 
-/* ---------- SECTION HEADERS ---------- */
+/* SECTION HEADERS */
 .sec-head{margin-bottom:52px}
 .sec-num{font-family:var(--mono);font-size:.8rem;letter-spacing:.14em;color:var(--orange);display:block;margin-bottom:12px}
 .sec-title{font-family:var(--display);font-weight:900;font-size:clamp(2.2rem,5vw,3.6rem);text-transform:uppercase;letter-spacing:-.02em;line-height:1}
 
-/* ---------- SERVIZI (ledger rows) ---------- */
+/* SERVIZI */
 .services{padding:90px 0}
 .service{display:grid;grid-template-columns:80px 1fr auto 40px;gap:28px;align-items:center;padding:34px 20px;border-top:2px solid var(--ink);text-decoration:none;color:var(--ink);transition:background .25s,color .25s;cursor:pointer}
 .service:last-of-type{border-bottom:2px solid var(--ink)}
@@ -106,11 +106,16 @@ nav .container{display:flex;justify-content:space-between;align-items:center;hei
 .service:hover{background:var(--ink);color:var(--paper)}
 .service:hover p{color:rgba(241,243,236,.7)}
 .service:hover .arrow{transform:translateX(8px);color:var(--orange)}
+.extras{margin-top:36px;border:2px dashed var(--line);padding:24px 28px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;background:rgba(255,255,255,.5)}
+.extras-label{font-family:var(--display);font-weight:800;font-size:.9rem;text-transform:uppercase;width:100%}
+.extras-item{font-family:var(--mono);font-size:.8rem;color:rgba(15,22,19,.7)}
+.extras-item b{color:var(--green)}
 
-/* ---------- CASE STUDY (dark) ---------- */
+/* CASE STUDY */
 .cases{background:var(--green-dark);color:var(--paper);padding:100px 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
 .cases .sec-num{color:#4ADE9B}
 .case{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;padding:56px 0;border-top:1px solid rgba(241,243,236,.18)}
+.case:first-of-type{border-top:none;padding-top:0}
 .case-tag{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#4ADE9B;display:block;margin-bottom:14px}
 .case h3{font-family:var(--display);font-weight:900;font-size:2.2rem;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:14px}
 .case .desc{color:rgba(241,243,236,.75);font-size:1rem;margin-bottom:22px;max-width:520px}
@@ -125,7 +130,7 @@ nav .container{display:flex;justify-content:space-between;align-items:center;hei
 .metric .val.g{color:#4ADE9B}
 .metric .lab{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(241,243,236,.55);margin-top:8px}
 
-/* ---------- STACK ---------- */
+/* STACK */
 .stack{padding:90px 0}
 .stack-row{display:flex;gap:20px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .stack-cat{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);font-weight:600;min-width:170px}
@@ -133,7 +138,7 @@ nav .container{display:flex;justify-content:space-between;align-items:center;hei
 .chip{font-family:var(--mono);font-size:.8rem;border:1.5px solid var(--ink);padding:7px 16px;background:#fff;transition:all .2s;cursor:default}
 .chip:hover{background:var(--green);color:#fff;transform:translateY(-3px);box-shadow:3px 3px 0 var(--ink)}
 
-/* ---------- PERCORSO ---------- */
+/* PERCORSO */
 .journey{padding:90px 0;background:rgba(255,255,255,.5)}
 .timeline{border-left:2px solid var(--ink);padding-left:40px;margin-left:8px}
 .t-item{position:relative;padding-bottom:44px}
@@ -145,7 +150,7 @@ nav .container{display:flex;justify-content:space-between;align-items:center;hei
 .t-company{font-weight:600;font-size:.92rem;color:var(--orange);margin-bottom:8px}
 .t-item p{font-size:.92rem;color:rgba(15,22,19,.68);max-width:640px}
 
-/* ---------- FORMAZIONE ---------- */
+/* FORMAZIONE */
 .edu{padding:90px 0}
 .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:32px}
 .edu-card{border:2px solid var(--ink);background:#fff;padding:28px;box-shadow:6px 6px 0 var(--ink);transition:all .2s}
@@ -156,8 +161,8 @@ nav .container{display:flex;justify-content:space-between;align-items:center;hei
 .certs{display:flex;gap:14px;flex-wrap:wrap}
 .cert{font-family:var(--mono);font-size:.8rem;font-weight:600;letter-spacing:.06em;border:2px solid var(--green);color:var(--green);padding:9px 20px;background:rgba(11,138,75,.06)}
 
-/* ---------- CTA ---------- */
-.cta{background:var(--orange);border-top:2px solid var(--ink);padding:100px 0;text-align:left}
+/* CTA */
+.cta{background:var(--orange);border-top:2px solid var(--ink);padding:100px 0}
 .cta .small{font-family:var(--mono);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;display:block}
 .cta h2{font-family:var(--display);font-weight:900;font-size:clamp(3rem,9vw,6.5rem);text-transform:uppercase;letter-spacing:-.03em;line-height:.95;color:var(--ink);margin-bottom:20px}
 .cta p{font-size:1.1rem;color:rgba(15,22,19,.8);max-width:520px;margin-bottom:36px}
@@ -166,17 +171,17 @@ nav .container{display:flex;justify-content:space-between;align-items:center;hei
 .cta .btn-ghost{border-color:var(--ink);color:var(--ink)}
 .cta .btn-ghost:hover{background:var(--ink);color:var(--orange)}
 
-/* ---------- FOOTER ---------- */
+/* FOOTER */
 footer{background:var(--ink);color:var(--paper);padding:44px 0}
 footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-family:var(--mono);font-size:.75rem;letter-spacing:.08em}
 footer a{color:#4ADE9B;text-decoration:none}
 footer a:hover{color:var(--orange)}
 
-/* ---------- REVEAL ---------- */
+/* REVEAL */
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
 
-/* ---------- RESPONSIVE ---------- */
+/* RESPONSIVE */
 @media(max-width:960px){
   .hero{grid-template-columns:1fr;padding:60px 0}
   .dash{transform:none;max-width:480px}
@@ -186,6 +191,7 @@ footer a:hover{color:var(--orange)}
   .service .arrow{display:none}
   .nav-links a{display:none}
   .edu-grid{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
 }
 </style>
 </head>
@@ -194,8 +200,8 @@ footer a:hover{color:var(--orange)}
 <!-- TICKER -->
 <div class="ticker">
   <div class="ticker-track">
-    <span>PLANTBIT — CPL €2 <b>✦</b> LAVANDA NATURALE — 3 ORDINI IN 7 GIORNI <b>✦</b> SCUTER — €1.8K/MO GESTITI <b>✦</b> UNGUESS — PLG LAUNCH <b>✦</b> ~20 CLIENTI GESTITI <b>✦</b> META ADS · GOOGLE ADS · TIKTOK ADS <b>✦</b>&nbsp;</span>
-    <span>PLANTBIT — CPL €2 <b>✦</b> LAVANDA NATURALE — 3 ORDINI IN 7 GIORNI <b>✦</b> SCUTER — €1.8K/MO GESTITI <b>✦</b> UNGUESS — PLG LAUNCH <b>✦</b> ~20 CLIENTI GESTITI <b>✦</b> META ADS · GOOGLE ADS · TIKTOK ADS <b>✦</b>&nbsp;</span>
+    <span>PLANTBIT — 140 LEAD A €2,17 <b>✦</b> SCUTER — 140 ACQUISIZIONI/SETTIMANA <b>✦</b> LAVANDA NATURALE — 0→1 IN 7 GIORNI <b>✦</b> UNGUESS — 3 PRODOTTI PLG <b>✦</b> ~20 CLIENTI GESTITI <b>✦</b> META ADS · GOOGLE ADS · TIKTOK ADS <b>✦</b>&nbsp;</span>
+    <span>PLANTBIT — 140 LEAD A €2,17 <b>✦</b> SCUTER — 140 ACQUISIZIONI/SETTIMANA <b>✦</b> LAVANDA NATURALE — 0→1 IN 7 GIORNI <b>✦</b> UNGUESS — 3 PRODOTTI PLG <b>✦</b> ~20 CLIENTI GESTITI <b>✦</b> META ADS · GOOGLE ADS · TIKTOK ADS <b>✦</b>&nbsp;</span>
   </div>
 </div>
 
@@ -208,7 +214,7 @@ footer a:hover{color:var(--orange)}
       <a href="#risultati">Risultati</a>
       <a href="#stack">Stack</a>
       <a href="#percorso">Percorso</a>
-      <a href="#contatti">Contatti</a>
+      <a href="https://calendly.com/f-ciaccio8/30min" target="_blank">Prenota Call</a>
       <span class="badge"><span class="dot"></span>Disponibile</span>
     </div>
   </div>
@@ -222,7 +228,7 @@ footer a:hover{color:var(--orange)}
       <h1>Fernando<br><span class="outline">Ciaccio</span><span class="accent">.</span></h1>
       <p class="sub">Trasformo i dati in crescita: performance marketing, product analytics e automation in un unico sistema. Per startup e PMI che vogliono numeri, non promesse.</p>
       <div class="hero-buttons">
-        <a href="#contatti" class="btn btn-solid">Prenota una call →</a>
+        <a href="https://calendly.com/f-ciaccio8/30min" target="_blank" class="btn btn-solid">Prenota call 30 min →</a>
         <a href="#risultati" class="btn btn-ghost">Vedi i risultati</a>
       </div>
       <div class="sector-tags">
@@ -242,8 +248,8 @@ footer a:hover{color:var(--orange)}
       </div>
       <div class="chart-label">Andamento performance — ultime 7 settimane</div>
       <div class="dash-grid">
-        <div class="dash-stat"><div class="num" data-count="2" data-prefix="€">€0</div><div class="lbl">CPL medio — Plantbit</div></div>
-        <div class="dash-stat"><div class="num o" data-count="50" data-prefix="€">€0</div><div class="lbl">Costo per SQL</div></div>
+        <div class="dash-stat"><div class="num" data-count="2.17" data-decimals="2" data-prefix="€">€0</div><div class="lbl">CPL medio — Plantbit</div></div>
+        <div class="dash-stat"><div class="num o" data-count="140">0</div><div class="lbl">Acquisizioni/sett. — Scuter</div></div>
         <div class="dash-stat"><div class="num" data-count="20" data-prefix="~">~0</div><div class="lbl">Clienti gestiti</div></div>
         <div class="dash-stat"><div class="num o" data-count="3" data-suffix="+">0+</div><div class="lbl">Anni di esperienza</div></div>
       </div>
@@ -259,26 +265,33 @@ footer a:hover{color:var(--orange)}
       <span class="sec-num">( 01 — SERVIZI )</span>
       <h2 class="sec-title">Cosa posso<br>fare per te</h2>
     </div>
-    <a class="service reveal" href="#contatti">
+    <a class="service reveal" href="https://calendly.com/f-ciaccio8/30min" target="_blank">
       <span class="idx">01</span>
-      <div><h3>Meta Ads Management</h3><p>Strategia full-funnel, setup Pixel + CAPI, creative testing e ottimizzazione settimanale. Per e-commerce, SaaS e attività locali.</p></div>
-      <span class="price">da €150</span><span class="arrow">→</span>
-    </a>
-    <a class="service reveal" href="#contatti">
-      <span class="idx">02</span>
-      <div><h3>Marketing Audit</h3><p>Analisi completa di ads, tracking, funnel e analytics. Report operativo con 5-10 azioni priorizzate. Scopri dove stai perdendo soldi.</p></div>
-      <span class="price">da €80</span><span class="arrow">→</span>
-    </a>
-    <a class="service reveal" href="#contatti">
-      <span class="idx">03</span>
-      <div><h3>Automation + AI</h3><p>Setup CRM (Klaviyo, HubSpot, Customer.io), flussi email, copy AI-powered e integrazioni Zapier/Make. Più revenue dallo stesso traffico.</p></div>
-      <span class="price">da €300</span><span class="arrow">→</span>
-    </a>
-    <a class="service reveal" href="#contatti">
-      <span class="idx">04</span>
-      <div><h3>Growth Retainer</h3><p>Il tuo growth team esterno: ads multi-canale, analytics, automation, reporting mensile e call strategiche periodiche.</p></div>
+      <div><h3>Meta Ads Management</h3><p>Gestione mensile campagne full-funnel: strategia, targeting, ottimizzazione settimanale, report. Per e-commerce, SaaS e attività locali.</p></div>
       <span class="price">da €500/mese</span><span class="arrow">→</span>
     </a>
+    <a class="service reveal" href="https://calendly.com/f-ciaccio8/30min" target="_blank">
+      <span class="idx">02</span>
+      <div><h3>Marketing Audit</h3><p>Analisi completa di ads, tracking, funnel e analytics. Report operativo di 10+ pagine con azioni priorizzate + call di 30 min.</p></div>
+      <span class="price">da €300</span><span class="arrow">→</span>
+    </a>
+    <a class="service reveal" href="https://calendly.com/f-ciaccio8/30min" target="_blank">
+      <span class="idx">03</span>
+      <div><h3>Automation + AI</h3><p>Setup CRM (Klaviyo, HubSpot, Customer.io), flussi email, copy AI-powered e integrazioni. Più revenue dallo stesso traffico.</p></div>
+      <span class="price">da €600</span><span class="arrow">→</span>
+    </a>
+    <a class="service reveal" href="https://calendly.com/f-ciaccio8/30min" target="_blank">
+      <span class="idx">04</span>
+      <div><h3>Growth Retainer</h3><p>Il tuo growth team esterno: ads multi-canale, analytics, automation, reporting mensile e call strategiche. Tutto incluso.</p></div>
+      <span class="price">da €1.000/mese</span><span class="arrow">→</span>
+    </a>
+    <div class="extras reveal">
+      <span class="extras-label">⚡ Extra su richiesta:</span>
+      <span class="extras-item">Setup iniziale (BM, Pixel, CAPI, tracking) — <b>€150</b></span>
+      <span class="extras-item">Creatività statiche — <b>da €50/cad</b></span>
+      <span class="extras-item">Video ads — <b>da €80/cad</b></span>
+      <span class="extras-item">Set creativo completo (4-6 asset) — <b>da €250</b></span>
+    </div>
   </div>
 </section>
 
@@ -294,41 +307,44 @@ footer a:hover{color:var(--orange)}
       <div>
         <span class="case-tag">Case 01 — AgriTech · B2B</span>
         <h3>Plantbit</h3>
-        <p class="desc">Lead generation per agricoltori e agronomi tramite Meta Lead Ads: un target di nicchia che richiedeva creatività verticali e un funnel di qualificazione efficiente.</p>
-        <p class="did"><b>Cosa ho fatto:</b> creatività ad hoc per il settore agricolo, campagne Lead Ads, ottimizzazione continua su CPL e qualità del lead fino alla qualifica SQL.</p>
-        <div class="tools"><span>Meta Ads</span><span>Lead Ads</span><span>Creative Testing</span><span>Funnel</span></div>
+        <p class="desc">Lead generation per agricoltori e agronomi tramite Meta Lead Ads. Il settore AgriTech B2B ha CPL medi di €10-15: qui siamo partiti a €2,17 con un tasso di conversione lead→SQL superiore al 20%.</p>
+        <p class="did"><b>Cosa ho fatto:</b> creatività verticali sul settore agricolo, campagne Lead Ads con targeting di nicchia, ottimizzazione continua su CPL e qualità del lead. Risultato: 140 lead generati con un funnel che converte 1 su 5 in opportunità qualificata.</p>
+        <div class="tools"><span>Meta Ads</span><span>Lead Ads</span><span>Creative Testing</span><span>Funnel B2B</span></div>
       </div>
       <div class="metrics">
-        <div class="metric"><div class="val" data-count="2" data-prefix="€">€0</div><div class="lab">Costo per lead</div></div>
-        <div class="metric"><div class="val g" data-count="50" data-prefix="€">€0</div><div class="lab">Costo per SQL</div></div>
+        <div class="metric"><div class="val" data-count="2.17" data-decimals="2" data-prefix="€">€0</div><div class="lab">CPL medio (vs €10-15 settore)</div></div>
+        <div class="metric"><div class="val g" data-count="140">0</div><div class="lab">Lead generati</div></div>
+        <div class="metric"><div class="val" data-count="20" data-suffix="%+">0%+</div><div class="lab">Conversione lead→SQL</div></div>
       </div>
     </div>
 
     <div class="case reveal">
       <div>
-        <span class="case-tag">Case 02 — E-commerce · B2C</span>
+        <span class="case-tag">Case 02 — Mobility · Sharing Economy</span>
+        <h3>Scuter</h3>
+        <p class="desc">Gestione account Meta Ads per un servizio di scooter sharing a Milano (cliente LTV). Mercato iper-competitivo con 4+ player attivi e budget 10x superiori. Obiettivo cliente: CPI sotto €2.</p>
+        <p class="did"><b>Cosa ho fatto:</b> allocazione budget (€1.8K/mese), ottimizzazione campagne su install e acquisizione, test creatività, reporting settimanale. Risultato: obiettivo CPI raggiunto e 140 nuove acquisizioni ogni settimana a €3,20 di costo medio.</p>
+        <div class="tools"><span>Meta Ads</span><span>Google Ads</span><span>App Install</span><span>Budget Allocation</span></div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="val" data-count="2" data-prefix="€">€0</div><div class="lab">Cost Per Install (obiettivo ✓)</div></div>
+        <div class="metric"><div class="val g" data-count="140">0</div><div class="lab">Acquisizioni / settimana</div></div>
+        <div class="metric"><div class="val" data-count="3.20" data-decimals="2" data-prefix="€">€0</div><div class="lab">Costo medio acquisizione</div></div>
+      </div>
+    </div>
+
+    <div class="case reveal">
+      <div>
+        <span class="case-tag">Case 03 — E-commerce · B2C</span>
         <h3>Lavanda Naturale</h3>
-        <p class="desc">E-commerce B2C partito da zero: nessun storico, nessun dato. Obiettivo: validare il prodotto e generare le prime vendite con targeting locale.</p>
-        <p class="did"><b>Cosa ho fatto:</b> setup completo del Business Manager da zero (Pixel, CAPI), ottimizzazione creatività, campagne geolocalizzate per massimizzare rilevanza e conversioni.</p>
+        <p class="desc">E-commerce B2C partito da zero: nessun storico, nessun pixel, nessun dato. Obiettivo: validare il prodotto nel minor tempo possibile con budget minimo (€10/giorno) e targeting locale.</p>
+        <p class="did"><b>Cosa ho fatto:</b> setup completo Business Manager da zero (Pixel, CAPI, catalogo), creazione creatività, campagne geolocalizzate. Risultato: prime 3 vendite in 7 giorni, prodotto validato, il cliente ha poi scalato a livello nazionale.</p>
         <div class="tools"><span>Meta Ads</span><span>Business Manager</span><span>Pixel + CAPI</span><span>Geotargeting</span></div>
       </div>
       <div class="metrics">
-        <div class="metric"><div class="val" data-count="3">0</div><div class="lab">Ordini in settimana 1</div></div>
-        <div class="metric"><div class="val g">0→1</div><div class="lab">BM creato da zero</div></div>
-      </div>
-    </div>
-
-    <div class="case reveal">
-      <div>
-        <span class="case-tag">Case 03 — Mobility · Sharing</span>
-        <h3>Scuter</h3>
-        <p class="desc">Gestione account Meta Ads per un servizio di scooter sharing a Milano (cliente gestito con LTV): budget mensile di €1.8K in un mercato competitivo.</p>
-        <p class="did"><b>Cosa ho fatto:</b> allocazione budget, ottimizzazione campagne, test creatività, monitoraggio KPI e reporting periodico al team.</p>
-        <div class="tools"><span>Meta Ads</span><span>Google Ads</span><span>Budget Allocation</span><span>Reporting</span></div>
-      </div>
-      <div class="metrics">
-        <div class="metric"><div class="val" data-count="1.8" data-decimals="1" data-prefix="€" data-suffix="K">€0K</div><div class="lab">Budget mensile gestito</div></div>
-        <div class="metric"><div class="val g">MI</div><div class="lab">Mercato: Milano</div></div>
+        <div class="metric"><div class="val">0→1</div><div class="lab">BM creato da zero</div></div>
+        <div class="metric"><div class="val g" data-count="7">0</div><div class="lab">Giorni alle prime vendite</div></div>
+        <div class="metric"><div class="val" data-count="10" data-prefix="€" data-suffix="/gg">€0/gg</div><div class="lab">Budget iniziale</div></div>
       </div>
     </div>
 
@@ -336,13 +352,14 @@ footer a:hover{color:var(--orange)}
       <div>
         <span class="case-tag">Case 04 — B2B SaaS · PLG</span>
         <h3>Unguess</h3>
-        <p class="desc">Supporto al lancio di nuovi prodotti in ottica Product-Led Growth, dove il prodotto stesso è il principale driver di acquisizione e retention.</p>
-        <p class="did"><b>Cosa ho fatto:</b> strategia di lancio, campagne performance, product analytics per ottimizzare il funnel di attivazione e conversione.</p>
+        <p class="desc">Lancio di 3 nuovi prodotti in ottica Product-Led Growth: il prodotto stesso come primo canale di acquisizione e retention. Fase early-stage con dati in costruzione.</p>
+        <p class="did"><b>Cosa ho fatto:</b> definizione strategia di lancio per 3 prodotti, setup campagne performance, configurazione product analytics per tracciare attivazione e conversione. Modello PLG: funnel guidato dal prodotto, non dal sales team.</p>
         <div class="tools"><span>Meta Ads</span><span>Product Analytics</span><span>PLG Strategy</span><span>Funnel Analysis</span></div>
       </div>
       <div class="metrics">
-        <div class="metric"><div class="val">PLG</div><div class="lab">Modello di crescita</div></div>
-        <div class="metric"><div class="val g">NEW</div><div class="lab">Lancio nuovi prodotti</div></div>
+        <div class="metric"><div class="val" data-count="3">0</div><div class="lab">Prodotti lanciati</div></div>
+        <div class="metric"><div class="val g">PLG</div><div class="lab">Modello di crescita</div></div>
+        <div class="metric"><div class="val">B2B</div><div class="lab">SaaS · Early-stage</div></div>
       </div>
     </div>
 
@@ -432,12 +449,11 @@ footer a:hover{color:var(--orange)}
   <div class="container">
     <span class="small reveal">// Hai un prodotto da far crescere?</span>
     <h2 class="reveal">Parliamone.</h2>
-    <p class="reveal">Call gratuita di 15 minuti. Nessun impegno, solo idee concrete basate sui tuoi dati.</p>
+    <p class="reveal">Call gratuita di 30 minuti. Nessun impegno, solo idee concrete basate sui tuoi dati.</p>
     <div class="hero-buttons reveal">
-      <a href="mailto:f.ciaccio8@gmail.com" class="btn btn-solid">📩 Scrivimi una email</a>
-      <a href="tel:+393459090421" class="btn btn-ghost">+39 345 9090421</a>
-      <a href="https://www.linkedin.com/in/IL-TUO-PROFILO" class="btn btn-ghost">LinkedIn ↗</a>
-      <a href="https://www.fiverr.com/IL-TUO-USERNAME" class="btn btn-ghost">Fiverr ↗</a>
+      <a href="https://calendly.com/f-ciaccio8/30min" target="_blank" class="btn btn-solid">📅 Prenota call 30 min</a>
+      <a href="mailto:f.ciaccio8@gmail.com" class="btn btn-ghost">📩 f.ciaccio8@gmail.com</a>
+      <a href="https://www.linkedin.com/in/fernando-ciaccio-b78799261/" target="_blank" class="btn btn-ghost">LinkedIn ↗</a>
     </div>
   </div>
 </section>
@@ -446,36 +462,16 @@ footer a:hover{color:var(--orange)}
 <footer>
   <div class="container">
     <span>© 2026 FERNANDO CIACCIO — GROWTH MARKETING CONSULTANT · ROMA</span>
-    <span><a href="mailto:f.ciaccio8@gmail.com">f.ciaccio8@gmail.com</a> · FATTO CON DATI, STRATEGIA E CAFFÈ ☕</span>
+    <span><a href="mailto:f.ciaccio8@gmail.com">f.ciaccio8@gmail.com</a> · <a href="tel:+393459090421">+39 345 9090421</a> · FATTO CON DATI, STRATEGIA E CAFFÈ ☕</span>
   </div>
 </footer>
 
 <script>
-// Scroll reveal
-const io = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-}, { threshold: 0.12 });
-document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-// Contatori animati
-function animateCount(el) {
-  const target = parseFloat(el.dataset.count);
-  const dec = parseInt(el.dataset.decimals || 0);
-  const prefix = el.dataset.prefix || '';
-  const suffix = el.dataset.suffix || '';
-  const dur = 1400, start = performance.now();
-  function tick(now) {
-    const p = Math.min((now - start) / dur, 1);
-    const eased = 1 - Math.pow(1 - p, 3);
-    el.textContent = prefix + (target * eased).toFixed(dec) + suffix;
-    if (p < 1) requestAnimationFrame(tick);
-  }
-  requestAnimationFrame(tick);
-}
-const ioNum = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { animateCount(e.target); ioNum.unobserve(e.target); } });
-}, { threshold: 0.5 });
-document.querySelectorAll('[data-count]').forEach(el => ioNum.observe(el));
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+function animateCount(el){const t=parseFloat(el.dataset.count),d=parseInt(el.dataset.decimals||0),p=el.dataset.prefix||'',s=el.dataset.suffix||'',dur=1400,st=performance.now();function tick(now){const pr=Math.min((now-st)/dur,1),e=1-Math.pow(1-pr,3);el.textContent=p+(t*e).toFixed(d)+s;if(pr<1)requestAnimationFrame(tick)}requestAnimationFrame(tick)}
+const ioN=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){animateCount(e.target);ioN.unobserve(e.target)}})},{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>ioN.observe(el));
 </script>
 
 </body>
